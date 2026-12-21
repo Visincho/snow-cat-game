@@ -1,0 +1,1496 @@
+[
+ {
+  "id": "cortina",
+  "name": "Cortina d'Ampezzo",
+  "area": "Tofane",
+  "country": "IT",
+  "flag": "🇮🇹",
+  "blurb": "Groom the Olympia delle Tofane under the pink Dolomite walls before the 2026 Olympians drop in.",
+  "difficulty": 5,
+  "pisteCount": 50,
+  "pisteKm": 40.8,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-01-15",
+   "races": [
+    {
+     "date": "2027-01-15",
+     "gender": "W",
+     "discipline": "DH"
+    },
+    {
+     "date": "2027-01-16",
+     "gender": "W",
+     "discipline": "DH"
+    },
+    {
+     "date": "2027-01-17",
+     "gender": "W",
+     "discipline": "SG"
+    }
+   ],
+   "course": "Olympia delle Tofane",
+   "sections": [
+    "Tofana Schuss",
+    "Duca d’Aosta",
+    "Rumerlo"
+   ],
+   "hook": "One year after the Olympics",
+   "fact": "The Olympia delle Tofane hosted the women’s alpine events of the 2026 Winter Olympics.",
+   "source": "https://en.wikipedia.org/wiki/Olympia_delle_Tofane"
+  },
+  "goalCount": 10,
+  "goalHa": 15.36
+ },
+ {
+  "id": "bormio",
+  "name": "Bormio",
+  "area": "Stelvio",
+  "country": "IT",
+  "flag": "🇮🇹",
+  "blurb": "The Stelvio: icy, dark and relentless — the men’s Olympic downhill needs a perfect surface.",
+  "difficulty": 3,
+  "pisteCount": 40,
+  "pisteKm": 29.4,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2026-12-28",
+   "races": [
+    {
+     "date": "2026-12-28",
+     "gender": "M",
+     "discipline": "DH"
+    },
+    {
+     "date": "2026-12-29",
+     "gender": "M",
+     "discipline": "SG"
+    }
+   ],
+   "course": "Stelvio",
+   "sections": [
+    "Carcentina",
+    "Ciuk",
+    "La Rocca",
+    "San Pietro"
+   ],
+   "hook": "The iciest downhill of the year",
+   "fact": "Host of the men’s alpine events at the Milano Cortina 2026 Olympics.",
+   "source": "https://en.wikipedia.org/wiki/Pista_Stelvio"
+  },
+  "goalCount": 10,
+  "goalHa": 11.46
+ },
+ {
+  "id": "livigno",
+  "name": "Livigno",
+  "area": "Mottolino",
+  "country": "IT",
+  "flag": "🇮🇹",
+  "blurb": "Sunny, high and wide open: keep Mottolino’s cruisers and famous snowpark in shape.",
+  "difficulty": 3,
+  "pisteCount": 98,
+  "pisteKm": 66,
+  "goalCount": 10,
+  "goalHa": 11.11
+ },
+ {
+  "id": "cervinia",
+  "name": "Breuil-Cervinia",
+  "area": "Plan Maison – Plateau Rosa",
+  "country": "IT",
+  "flag": "🇮🇹",
+  "blurb": "Endless glacier highways beneath the Matterhorn — the Ventina alone is a marathon.",
+  "difficulty": 3,
+  "pisteCount": 78,
+  "pisteKm": 74.1,
+  "goalCount": 10,
+  "goalHa": 11.59
+ },
+ {
+  "id": "zermatt",
+  "name": "Zermatt",
+  "area": "Matterhorn glacier paradise",
+  "country": "CH",
+  "flag": "🇨🇭",
+  "blurb": "The Swiss side of the Matterhorn: Klein Matterhorn glacier, Gornergrat and Sunnegga, down to the car-free village.",
+  "difficulty": 2,
+  "pisteCount": 57,
+  "pisteKm": 57.1,
+  "goalCount": 10,
+  "goalHa": 9.07
+ },
+ {
+  "id": "kitzbuehel",
+  "name": "Kitzbühel",
+  "area": "Hahnenkamm",
+  "country": "AT",
+  "flag": "🇦🇹",
+  "blurb": "Mausefalle, Steilhang, Hausbergkante: prepare the Streif, the most feared downhill on Earth.",
+  "difficulty": 4,
+  "pisteCount": 72,
+  "pisteKm": 80.1,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-01-22",
+   "races": [
+    {
+     "date": "2027-01-22",
+     "gender": "M",
+     "discipline": "SG"
+    },
+    {
+     "date": "2027-01-23",
+     "gender": "M",
+     "discipline": "DH"
+    },
+    {
+     "date": "2027-01-24",
+     "gender": "M",
+     "discipline": "SL"
+    }
+   ],
+   "course": "Streif",
+   "sections": [
+    "Mausefalle",
+    "Steilhang",
+    "Hausbergkante",
+    "Zielschuss"
+   ],
+   "hook": "The most feared downhill on Earth",
+   "fact": "The Mausefalle drops at up to 85%: racers jump up to 80 m right after the start.",
+   "source": "https://en.wikipedia.org/wiki/Streif"
+  },
+  "goalCount": 10,
+  "goalHa": 14.55
+ },
+ {
+  "id": "stmoritz",
+  "name": "St. Moritz",
+  "area": "Corviglia",
+  "country": "CH",
+  "flag": "🇨🇭",
+  "blurb": "Champagne climate and Engadin sunshine on the slopes where alpine World Cups were born.",
+  "difficulty": 2,
+  "pisteCount": 68,
+  "pisteKm": 60.2,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2026-12-18",
+   "races": [
+    {
+     "date": "2026-12-18",
+     "gender": "W",
+     "discipline": "SG"
+    },
+    {
+     "date": "2026-12-19",
+     "gender": "W",
+     "discipline": "SG",
+     "status": "cancelled",
+     "note": "heavy snow, poor visibility"
+    },
+    {
+     "date": "2026-12-20",
+     "gender": "W",
+     "discipline": "GS",
+     "status": "cancelled",
+     "note": "weather"
+    }
+   ],
+   "course": "Corviglia",
+   "sections": [],
+   "hook": "Where it all started",
+   "fact": "St. Moritz hosted the Winter Olympics twice, in 1928 and 1948.",
+   "source": "https://en.wikipedia.org/wiki/St._Moritz"
+  },
+  "goalCount": 10,
+  "goalHa": 8.58
+ },
+ {
+  "id": "aspen",
+  "name": "Aspen Mountain",
+  "area": "Ajax",
+  "country": "US",
+  "flag": "🇺🇸",
+  "blurb": "No beginner runs, all attitude: Ajax’s steep fall-line groomers drop straight into town.",
+  "difficulty": 1,
+  "pisteCount": 137,
+  "pisteKm": 88.5,
+  "goalCount": 10,
+  "goalHa": 6.52
+ },
+ {
+  "id": "valdisere",
+  "name": "Val d'Isère",
+  "area": "Bellevarde",
+  "country": "FR",
+  "flag": "🇫🇷",
+  "blurb": "The Face de Bellevarde plunges 1000 m straight at the village — groom it for the Olympic legends.",
+  "difficulty": 4,
+  "pisteCount": 94,
+  "pisteKm": 81.5,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2026-12-12",
+   "races": [
+    {
+     "date": "2026-12-12",
+     "gender": "M",
+     "discipline": "GS"
+    },
+    {
+     "date": "2026-12-13",
+     "gender": "M",
+     "discipline": "SL"
+    }
+   ],
+   "course": "Face de Bellevarde",
+   "sections": [],
+   "hook": "1000 m straight at the village",
+   "fact": "The Face de Bellevarde was built for the 1992 Albertville Olympic downhill.",
+   "source": "https://en.wikipedia.org/wiki/Face_de_Bellevarde"
+  },
+  "goalCount": 10,
+  "goalHa": 13.42
+ },
+ {
+  "id": "soelden",
+  "name": "Sölden",
+  "area": "Rettenbach – Tiefenbach glacier",
+  "country": "AT",
+  "flag": "🇦🇹",
+  "blurb": "Eisfall, Gletscherkante, Elefantentränke: prepare the Rettenbach glacier GS for the season opener above Sölden.",
+  "difficulty": 4,
+  "pisteCount": 85,
+  "pisteKm": 80.6,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2026-10-24",
+   "races": [
+    {
+     "date": "2026-10-24",
+     "gender": "W",
+     "discipline": "GS"
+    },
+    {
+     "date": "2026-10-25",
+     "gender": "M",
+     "discipline": "GS"
+    }
+   ],
+   "course": "Rettenbach",
+   "sections": [
+    "Rettenbachjoch",
+    "Gletscherkante",
+    "Eisfall",
+    "Elefantentränke"
+   ],
+   "hook": "Glacier ice, season opener",
+   "fact": "The Eisfall pitch hits 68.2% (34.3°), the steepest point of the Rettenbach GS, opener since 2000.",
+   "source": "https://en.wikipedia.org/wiki/Rettenbach_(ski_slope)"
+  },
+  "opens": "2026-10-22",
+  "goalCount": 10,
+  "goalHa": 12.33
+ },
+ {
+  "id": "levi",
+  "name": "Levi",
+  "area": "Levi Fell",
+  "country": "FI",
+  "flag": "🇫🇮",
+  "blurb": "Lapland’s Levi Black: groom the slalom under polar night lights, where the winners take home a reindeer.",
+  "difficulty": 2,
+  "pisteCount": 77,
+  "pisteKm": 45.5,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2026-11-14",
+   "races": [
+    {
+     "date": "2026-11-14",
+     "gender": "W",
+     "discipline": "SL"
+    },
+    {
+     "date": "2026-11-15",
+     "gender": "M",
+     "discipline": "SL"
+    }
+   ],
+   "course": "Levi Black",
+   "sections": [
+    "Steepest pitch (52%)",
+    "Preston’s Pitch"
+   ],
+   "hook": "Win it, take home a reindeer",
+   "fact": "Levi’s slalom winners take home a reindeer, and get to name it.",
+   "source": "https://en.wikipedia.org/wiki/Levi,_Finland"
+  },
+  "opens": "2026-11-12",
+  "goalCount": 10,
+  "goalHa": 8.68
+ },
+ {
+  "id": "gurgl",
+  "name": "Obergurgl-Hochgurgl",
+  "area": "Kirchenkar",
+  "country": "AT",
+  "flag": "🇦🇹",
+  "blurb": "Kirchenkar, 548 m at up to 62%: prepare the Ötztal slalom wall that opens the World Cup slalom season.",
+  "difficulty": 1,
+  "pisteCount": 81,
+  "pisteKm": 53.8,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2026-11-21",
+   "races": [
+    {
+     "date": "2026-11-21",
+     "gender": "W",
+     "discipline": "SL"
+    },
+    {
+     "date": "2026-11-22",
+     "gender": "M",
+     "discipline": "SL"
+    }
+   ],
+   "course": "Kirchenkar",
+   "sections": [
+    "Start at 2,475 m",
+    "Finish at 2,265 m",
+    "62% max gradient"
+   ],
+   "hook": "Opening slalom on 62% ice",
+   "fact": "The Kirchenkar slalom starts at 2,475 m and pitches up to 62%: the season’s first slalom.",
+   "source": "https://www.gurgl.com/en/events-leisure-tips/events/audi-fis-ski-world-cup/world-cup-slope"
+  },
+  "opens": "2026-11-19",
+  "goalCount": 10,
+  "goalHa": 6.84
+ },
+ {
+  "id": "copper",
+  "name": "Copper Mountain",
+  "area": "Super Bee – Rosi’s Race Arena",
+  "country": "US",
+  "flag": "🇺🇸",
+  "blurb": "Encore Face, Lights Out, Rosi’s Face: groom the 11,500 ft World Cup speed course beneath the Super Bee chair.",
+  "difficulty": 2,
+  "pisteCount": 132,
+  "pisteKm": 105.4,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2026-11-28",
+   "races": [
+    {
+     "date": "2026-11-28",
+     "gender": "M",
+     "discipline": "SG",
+     "status": "cancelled",
+     "note": "snow and wind"
+    },
+    {
+     "date": "2026-11-29",
+     "gender": "M",
+     "discipline": "GS"
+    }
+   ],
+   "course": "West Encore",
+   "sections": [
+    "Encore Face",
+    "Sky Chutes",
+    "Lights Out",
+    "Rosi’s Face"
+   ],
+   "hook": "Racing at 11,545 feet",
+   "fact": "Copper first hosted the World Cup in 1976, when Rosi Mittermaier won GS and slalom there.",
+   "source": "https://www.aspentimes.com/news/stifel-copper-cup-viewers-guide-and-course-breakdown"
+  },
+  "opens": "2026-11-26",
+  "goalCount": 10,
+  "goalHa": 9.61
+ },
+ {
+  "id": "killington",
+  "name": "Killington",
+  "area": "Superstar & K-1",
+  "country": "US",
+  "flag": "🇺🇸",
+  "blurb": "Superstar drops off the K-1 on a Vermont ridge: groom the Beast of the East for the Killington Cup.",
+  "difficulty": 5,
+  "pisteCount": 148,
+  "pisteKm": 100.1,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2026-11-28",
+   "races": [
+    {
+     "date": "2026-11-28",
+     "gender": "W",
+     "discipline": "GS"
+    },
+    {
+     "date": "2026-11-29",
+     "gender": "W",
+     "discipline": "SL"
+    }
+   ],
+   "course": "Superstar",
+   "sections": [
+    "Highline Race Trail",
+    "Superstar",
+    "Cascade Runout"
+   ],
+   "hook": "Vermont ice, Beast of the East",
+   "fact": "The Killington Cup has been raced on Superstar since 2016.",
+   "source": "https://en.wikipedia.org/wiki/Killington_Ski_Resort"
+  },
+  "opens": "2026-11-26",
+  "goalCount": 10,
+  "goalHa": 15.93
+ },
+ {
+  "id": "beavercreek",
+  "name": "Beaver Creek",
+  "area": "Birds of Prey",
+  "country": "US",
+  "flag": "🇺🇸",
+  "blurb": "Brink, Talon, Harrier, Red Tail: prepare the Birds of Prey, the Colorado downhill that bites back.",
+  "difficulty": 2,
+  "pisteCount": 138,
+  "pisteKm": 126,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2026-12-03",
+   "races": [
+    {
+     "date": "2026-12-03",
+     "gender": "M",
+     "discipline": "DH",
+     "status": "cancelled",
+     "note": "moved to Val Gardena 17 Dec"
+    },
+    {
+     "date": "2026-12-04",
+     "gender": "M",
+     "discipline": "DH"
+    },
+    {
+     "date": "2026-12-05",
+     "gender": "M",
+     "discipline": "SG"
+    },
+    {
+     "date": "2026-12-06",
+     "gender": "M",
+     "discipline": "GS"
+    },
+    {
+     "date": "2026-12-11",
+     "gender": "W",
+     "discipline": "DH"
+    },
+    {
+     "date": "2026-12-12",
+     "gender": "W",
+     "discipline": "DH"
+    },
+    {
+     "date": "2026-12-13",
+     "gender": "W",
+     "discipline": "SG"
+    }
+   ],
+   "course": "Birds of Prey",
+   "sections": [
+    "Brink",
+    "Talon",
+    "Screech Owl",
+    "Harrier",
+    "Red Tail"
+   ],
+   "hook": "Grooming the Birds of Prey",
+   "fact": "In Dec 2021 Birds of Prey hosted four speed races on four consecutive days, a World Cup first.",
+   "source": "https://en.wikipedia.org/wiki/Birds_of_Prey_(ski_course)"
+  },
+  "opens": "2026-12-01",
+  "goalCount": 10,
+  "goalHa": 9.41
+ },
+ {
+  "id": "tremblant",
+  "name": "Mont-Tremblant",
+  "area": "Versant Sud",
+  "country": "CA",
+  "flag": "🇨🇦",
+  "blurb": "Flying Mile, Duncan, Lowell Thomas: groom the Laurentian giant where the women GS racers fly.",
+  "difficulty": 3,
+  "pisteCount": 89,
+  "pisteKm": 69.1,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2026-12-05",
+   "races": [
+    {
+     "date": "2026-12-05",
+     "gender": "W",
+     "discipline": "GS",
+     "status": "cancelled",
+     "note": "moved to Kronplatz, 20 Jan 2027"
+    },
+    {
+     "date": "2026-12-06",
+     "gender": "W",
+     "discipline": "GS",
+     "status": "cancelled"
+    }
+   ],
+   "course": "Flying Mile",
+   "sections": [
+    "Flying Mile",
+    "Saint-Bernard"
+   ],
+   "hook": "Flying Mile ice, zero snow",
+   "fact": "The Flying Mile GS course drops 320 m, from 590 m down to 270 m, and hosted its first World Cup in 1983.",
+   "source": "https://en.wikipedia.org/wiki/Flying_Mile"
+  },
+  "opens": "2026-12-03",
+  "goalCount": 10,
+  "goalHa": 10.08
+ },
+ {
+  "id": "valgardena",
+  "name": "Val Gardena",
+  "area": "Saslong",
+  "country": "IT",
+  "flag": "🇮🇹",
+  "blurb": "Camel Humps, Ciaslat, Ciampinoi: prepare the Saslong, the Dolomites’ classic downhill above Selva.",
+  "difficulty": 3,
+  "pisteCount": 102,
+  "pisteKm": 72.5,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2026-12-17",
+   "races": [
+    {
+     "date": "2026-12-17",
+     "gender": "M",
+     "discipline": "DH",
+     "note": "replaces the cancelled Beaver Creek downhill"
+    },
+    {
+     "date": "2026-12-18",
+     "gender": "M",
+     "discipline": "SG",
+     "status": "cancelled",
+     "note": "heavy snow"
+    },
+    {
+     "date": "2026-12-19",
+     "gender": "M",
+     "discipline": "DH",
+     "status": "cancelled",
+     "note": "heavy snow"
+    }
+   ],
+   "course": "Saslong",
+   "sections": [
+    "Spinel",
+    "Saut dl Moro",
+    "Camel Humps",
+    "Ciaslat",
+    "Nucia curve"
+   ],
+   "hook": "Three camel humps, one groomer",
+   "fact": "Uli Spiess was the first to fly the Camel Humps, in 1980; today they throw racers over 80 m.",
+   "source": "https://www.saslong.org/en/news/detail/the-jumps-and-bumps-of-the-saslong/"
+  },
+  "opens": "2026-12-15",
+  "goalCount": 10,
+  "goalHa": 11.41
+ },
+ {
+  "id": "altabadia",
+  "name": "Alta Badia",
+  "area": "Gran Risa",
+  "country": "IT",
+  "flag": "🇮🇹",
+  "blurb": "Pump Station, Col Frata, La sTreta: prepare the Gran Risa under floodlights, the Dolomites’ iciest giant slalom.",
+  "difficulty": 3,
+  "pisteCount": 73,
+  "pisteKm": 59.6,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2026-12-20",
+   "races": [
+    {
+     "date": "2026-12-20",
+     "gender": "M",
+     "discipline": "GS"
+    },
+    {
+     "date": "2026-12-21",
+     "gender": "M",
+     "discipline": "SL",
+     "note": "first men’s night slalom at Alta Badia"
+    }
+   ],
+   "course": "Gran Risa",
+   "sections": [
+    "Pump Station",
+    "Col Frata",
+    "La sTreta",
+    "La Curva Calait",
+    "Plans"
+   ],
+   "hook": "Gran Risa: 69% steep, 448 m",
+   "fact": "Gran Risa drops 448 m in 1,225 m with a max pitch of 69%; Stenmark won the first GS there in 1985.",
+   "source": "https://en.wikipedia.org/wiki/Gran_Risa"
+  },
+  "opens": "2026-12-18",
+  "goalCount": 10,
+  "goalHa": 10.77
+ },
+ {
+  "id": "courchevel",
+  "name": "Courchevel",
+  "area": "Les 3 Vallées – Courchevel 1850",
+  "country": "FR",
+  "flag": "🇫🇷",
+  "blurb": "Prepare the Émile Allais stadium for the floodlit slalom, then the Éclipse, the steep Worlds course above Courchevel 1850.",
+  "difficulty": 5,
+  "pisteCount": 196,
+  "pisteKm": 160.9,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2026-12-22",
+   "races": [
+    {
+     "date": "2026-12-22",
+     "gender": "W",
+     "discipline": "SL"
+    }
+   ],
+   "course": "Stade Émile Allais",
+   "sections": [
+    "Stade Émile Allais",
+    "L’Éclipse"
+   ],
+   "hook": "Slalom day above Courchevel 1850",
+   "fact": "Stade Émile Allais is named after the local racing legend (1912–2012) and has hosted women’s technical races since 2010.",
+   "source": "https://en.wikipedia.org/wiki/Stade_%C3%89mile-Allais"
+  },
+  "opens": "2026-12-20",
+  "goalCount": 10,
+  "goalHa": 16.76
+ },
+ {
+  "id": "campiglio",
+  "name": "Madonna di Campiglio",
+  "area": "3Tre – Spinale",
+  "country": "IT",
+  "flag": "🇮🇹",
+  "blurb": "Canalone Miramonti under floodlights: groom the 3Tre night slalom wall above Madonna di Campiglio.",
+  "difficulty": 2,
+  "pisteCount": 60,
+  "pisteKm": 50.8,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2026-12-23",
+   "races": [
+    {
+     "date": "2026-12-23",
+     "gender": "M",
+     "discipline": "SL",
+     "note": "night race"
+    }
+   ],
+   "course": "Canalone Miramonti",
+   "sections": [
+    "Minicentrale",
+    "Diagonale",
+    "Entrata Canalone",
+    "Ginocchio",
+    "Muro"
+   ],
+   "hook": "Night slalom on a steep wall",
+   "fact": "Designed in 1940 by mountaineer Bruno Detassis; up to 60% steep, only 470 m long.",
+   "source": "https://en.wikipedia.org/wiki/Canalone_Miramonti"
+  },
+  "opens": "2026-12-21",
+  "goalCount": 10,
+  "goalHa": 8.34
+ },
+ {
+  "id": "gosau",
+  "name": "Gosau",
+  "area": "Dachstein West",
+  "country": "AT",
+  "flag": "🇦🇹",
+  "blurb": "Hornspitz and Zwieselalm: prepare the first World Cup slope in the Dachstein foothills for the women’s GS and slalom.",
+  "difficulty": 4,
+  "pisteCount": 40,
+  "pisteKm": 31.2,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2026-12-28",
+   "races": [
+    {
+     "date": "2026-12-28",
+     "gender": "W",
+     "discipline": "GS"
+    },
+    {
+     "date": "2026-12-29",
+     "gender": "W",
+     "discipline": "SL"
+    }
+   ],
+   "course": "Hornspitz",
+   "sections": [
+    "Hornspitz I valley run",
+    "Hornspitz Express I finish area"
+   ],
+   "hook": "First women’s World Cup. Fresh snow.",
+   "fact": "Gosau hosts its first-ever women’s World Cup races in December 2026.",
+   "source": "https://www.dachsteinkoenig.at/en/salzkammergut/fis-ski-weltcup-2026/"
+  },
+  "opens": "2026-12-26",
+  "goalCount": 10,
+  "goalHa": 13.16
+ },
+ {
+  "id": "kranjskagora",
+  "name": "Kranjska Gora",
+  "area": "Podkoren",
+  "country": "SI",
+  "flag": "🇸🇮",
+  "blurb": "Prepare Podkoren 3 for the Vitranc Cup, a short, steep Julian Alps slope where GS and slalom are won by tenths.",
+  "difficulty": 2,
+  "pisteCount": 36,
+  "pisteKm": 19.5,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-01-02",
+   "races": [
+    {
+     "date": "2027-01-02",
+     "gender": "M",
+     "discipline": "GS"
+    },
+    {
+     "date": "2027-01-03",
+     "gender": "M",
+     "discipline": "SL"
+    },
+    {
+     "date": "2027-01-29",
+     "gender": "W",
+     "discipline": "GS"
+    },
+    {
+     "date": "2027-01-30",
+     "gender": "W",
+     "discipline": "SL"
+    }
+   ],
+   "course": "Podkoren 3",
+   "sections": [
+    "59% start pitch (GS)",
+    "blind rolls",
+    "slalom start at 1035 m"
+   ],
+   "hook": "Slovenia's steepest slope, 59%",
+   "fact": "The GS start of Podkoren 3 is 59% steep, the steepest part of any ski slope in Slovenia; it opened in 1983.",
+   "source": "https://en.wikipedia.org/wiki/Podkoren_3"
+  },
+  "opens": "2026-12-31",
+  "goalCount": 10,
+  "goalHa": 9.01
+ },
+ {
+  "id": "flachau",
+  "name": "Flachau",
+  "area": "Griessenkar",
+  "country": "AT",
+  "flag": "🇦🇹",
+  "blurb": "Under the Griessenkar floodlights: groom the Hermann Maier course for the women’s night slalom.",
+  "difficulty": 4,
+  "pisteCount": 46,
+  "pisteKm": 47.3,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-01-04",
+   "races": [
+    {
+     "date": "2027-01-04",
+     "gender": "W",
+     "discipline": "GS"
+    },
+    {
+     "date": "2027-01-05",
+     "gender": "W",
+     "discipline": "SL"
+    }
+   ],
+   "course": "Hermann Maier Weltcupstrecke",
+   "sections": [
+    "Start at 1,146 m",
+    "Floodlit finish stadium at 955 m"
+   ],
+   "hook": "Night slalom, groomed to glass",
+   "fact": "The course was renamed after Flachau native Hermann Maier on 3 January 2004.",
+   "source": "https://de.wikipedia.org/wiki/Hermann-Maier-Weltcupstrecke"
+  },
+  "opens": "2027-01-02",
+  "goalCount": 10,
+  "goalHa": 12.76
+ },
+ {
+  "id": "adelboden",
+  "name": "Adelboden",
+  "area": "Chuenisbärgli – Silleren",
+  "country": "CH",
+  "flag": "🇨🇭",
+  "blurb": "Zielhang, Chuenisbärgli, Silleren: prepare the steep GS and slalom wall that Adelboden’s crowd packs every January.",
+  "difficulty": 4,
+  "pisteCount": 78,
+  "pisteKm": 65.5,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-01-09",
+   "races": [
+    {
+     "date": "2027-01-09",
+     "gender": "M",
+     "discipline": "GS"
+    },
+    {
+     "date": "2027-01-10",
+     "gender": "M",
+     "discipline": "SL"
+    }
+   ],
+   "course": "Chuenisbärgli",
+   "sections": [
+    "Zielhang"
+   ],
+   "hook": "The finish wall the valley watches",
+   "fact": "The Chuenisbärgli finish slope (Zielhang) packs thousands of spectators into the stands every January.",
+   "source": "https://www.adelboden-lenk.ch"
+  },
+  "opens": "2027-01-07",
+  "goalCount": 10,
+  "goalHa": 14.67
+ },
+ {
+  "id": "valdifassa",
+  "name": "Val di Fassa",
+  "area": "Passo San Pellegrino",
+  "country": "IT",
+  "flag": "🇮🇹",
+  "blurb": "Muro Alberto, Muri del Poeta, Dosso del Camoscio: groom La VolatA for the women’s Dolomite downhill.",
+  "difficulty": 2,
+  "pisteCount": 48,
+  "pisteKm": 47.1,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-01-09",
+   "races": [
+    {
+     "date": "2027-01-09",
+     "gender": "W",
+     "discipline": "DH"
+    },
+    {
+     "date": "2027-01-10",
+     "gender": "W",
+     "discipline": "SG"
+    }
+   ],
+   "course": "La VolatA",
+   "sections": [
+    "Muro Alberto",
+    "Muro Manfroi",
+    "Muri del Poeta",
+    "Dosso del Camoscio"
+   ],
+   "hook": "Gradients up to 47 percent",
+   "fact": "La VolatA opened in 2017 and is named after San Pellegrino ski pioneer Alberto Vendruscolo.",
+   "source": "https://skiworldcup.fassa.com/en/ski-world-cup-val-di-fassa/la-volata"
+  },
+  "opens": "2027-01-07",
+  "goalCount": 10,
+  "goalHa": 9.4
+ },
+ {
+  "id": "wengen",
+  "name": "Wengen",
+  "area": "Lauberhorn",
+  "country": "CH",
+  "flag": "🇨🇭",
+  "blurb": "Russisprung, Hundschopf, Minschkante: groom the Lauberhorn, the longest downhill on the World Cup tour.",
+  "difficulty": 3,
+  "pisteCount": 84,
+  "pisteKm": 75.2,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-01-15",
+   "races": [
+    {
+     "date": "2027-01-15",
+     "gender": "M",
+     "discipline": "SG"
+    },
+    {
+     "date": "2027-01-16",
+     "gender": "M",
+     "discipline": "DH"
+    },
+    {
+     "date": "2027-01-17",
+     "gender": "M",
+     "discipline": "SL",
+     "note": "slalom on the Männlichen course"
+    }
+   ],
+   "course": "Lauberhorn",
+   "sections": [
+    "Russisprung",
+    "Hundschopf",
+    "Minschkante",
+    "Kernen-S",
+    "Hanneggschuss",
+    "Ziel-S"
+   ],
+   "hook": "The longest downhill on the tour",
+   "fact": "At about 4.4 km the Lauberhorn is the longest downhill on the World Cup tour.",
+   "source": "https://en.wikipedia.org/wiki/Lauberhorn_(ski_race)"
+  },
+  "opens": "2027-01-13",
+  "goalCount": 10,
+  "goalHa": 11.75
+ },
+ {
+  "id": "kronplatz",
+  "name": "Kronplatz",
+  "area": "Plan de Corones",
+  "country": "IT",
+  "flag": "🇮🇹",
+  "blurb": "Groom the Erta, the steep Kronplatz wall where the women’s giant slalom comes down every January.",
+  "difficulty": 2,
+  "pisteCount": 63,
+  "pisteKm": 50.7,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-01-19",
+   "races": [
+    {
+     "date": "2027-01-19",
+     "gender": "W",
+     "discipline": "GS"
+    },
+    {
+     "date": "2027-01-20",
+     "gender": "W",
+     "discipline": "GS",
+     "note": "the race rescheduled from Mont-Tremblant"
+    }
+   ],
+   "course": "Erta",
+   "sections": [
+    "Para Paulina",
+    "Soleseid",
+    "Spona",
+    "Sorega"
+   ],
+   "hook": "Dolomite GS wall, 61% steep",
+   "fact": "The Erta tops out at a 61% gradient over 1,325 m, one of the toughest women’s giant slalom courses on tour.",
+   "source": "https://en.wikipedia.org/wiki/Erta"
+  },
+  "opens": "2027-01-17",
+  "goalCount": 10,
+  "goalHa": 9.08
+ },
+ {
+  "id": "jasna",
+  "name": "Jasná",
+  "area": "Chopok",
+  "country": "SK",
+  "flag": "🇸🇰",
+  "blurb": "Chopok’s north face above Lúčky: groom the Slovak World Cup slopes for the women’s GS and slalom.",
+  "difficulty": 3,
+  "pisteCount": 45,
+  "pisteKm": 37.1,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-01-23",
+   "races": [
+    {
+     "date": "2027-01-23",
+     "gender": "W",
+     "discipline": "GS"
+    },
+    {
+     "date": "2027-01-24",
+     "gender": "W",
+     "discipline": "SL"
+    }
+   ],
+   "course": "Petra Vlhová slope",
+   "sections": [
+    "Luková start",
+    "Priehyba",
+    "Koliesko finish"
+   ],
+   "hook": "Petra Vlhová’s home hill",
+   "fact": "The GS starts at 1650 m and finishes at 1250 m, a 400 m drop; the slalom starts at 1450 m.",
+   "source": "https://www.alpineskiworldcup.com/post/alpine-ski-world-cup-jasna-preview"
+  },
+  "opens": "2027-01-21",
+  "goalCount": 10,
+  "goalHa": 11.91
+ },
+ {
+  "id": "schladming",
+  "name": "Schladming",
+  "area": "Planai",
+  "country": "AT",
+  "flag": "🇦🇹",
+  "blurb": "Under the floodlights of the Planai stadium: prepare the Nightrace slope for 50,000 roaring fans.",
+  "difficulty": 2,
+  "pisteCount": 54,
+  "pisteKm": 41.6,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-01-26",
+   "races": [
+    {
+     "date": "2027-01-26",
+     "gender": "M",
+     "discipline": "GS"
+    },
+    {
+     "date": "2027-01-27",
+     "gender": "M",
+     "discipline": "SL",
+     "note": "The Nightrace"
+    }
+   ],
+   "course": "Planai",
+   "sections": [
+    "Holzacker",
+    "Italienerloch",
+    "Zielhang"
+   ],
+   "hook": "Floodlights, 50,000 fans, one slope",
+   "fact": "The Planai night slalom drew 50,000 fans, the highest attendance on the World Cup circuit; floodlit races since 1997.",
+   "source": "https://en.wikipedia.org/wiki/Planai_(ski_course)"
+  },
+  "opens": "2027-01-24",
+  "goalCount": 10,
+  "goalHa": 9.32
+ },
+ {
+  "id": "chamonix",
+  "name": "Chamonix",
+  "area": "Les Houches – Kandahar",
+  "country": "FR",
+  "flag": "🇫🇷",
+  "blurb": "Groom the Verte des Houches under Mont Blanc: the Kandahar slalom hill has hosted World Cup racing since 1948.",
+  "difficulty": 1,
+  "pisteCount": 39,
+  "pisteKm": 32.5,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-01-30",
+   "races": [
+    {
+     "date": "2027-01-30",
+     "gender": "M",
+     "discipline": "SL"
+    }
+   ],
+   "course": "Verte des Houches",
+   "sections": [
+    "La Cassure",
+    "Schuss Battendier",
+    "Schuss des Dames"
+   ],
+   "hook": "Kandahar ice under Mont Blanc",
+   "fact": "The Kandahar has been held in Chamonix since 1948; the 2027 men’s slalom runs on the Verte des Houches.",
+   "source": "https://en.chamonix.com/events/temps-forts-grandes-manifestations/kandahar-alpine-ski-world-cup"
+  },
+  "opens": "2027-01-28",
+  "goalCount": 10,
+  "goalHa": 7.39
+ },
+ {
+  "id": "cransmontana",
+  "name": "Crans-Montana",
+  "area": "Cry d’Er – Mont Lachaux",
+  "country": "CH",
+  "flag": "🇨🇭",
+  "blurb": "Piste Nationale and Mont Lachaux above the Valais sun terrace: groom the 2027 World Championships downhills.",
+  "difficulty": 3,
+  "pisteCount": 75,
+  "pisteKm": 63.4,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-02-01",
+   "championships": true,
+   "races": [
+    {
+     "date": "2027-02-01",
+     "gender": "M",
+     "discipline": "Worlds",
+     "note": "1–14 Feb 2027: DH, SG, GS, SL and team combined for men and women, plus the mixed team parallel"
+    }
+   ],
+   "course": "Piste Nationale",
+   "sections": [
+    "Piste Nationale",
+    "Mont Lachaux",
+    "Cry d’Er"
+   ],
+   "hook": "Worlds on the sunny Valais terrace",
+   "fact": "Crans-Montana last hosted the World Championships in 1987; 2027 brings them back to the Valais.",
+   "source": "https://en.wikipedia.org/wiki/FIS_Alpine_World_Ski_Championships_1987"
+  },
+  "opens": "2027-01-30",
+  "goalCount": 10,
+  "goalHa": 11.38
+ },
+ {
+  "id": "garmisch",
+  "name": "Garmisch-Partenkirchen",
+  "area": "Kandahar",
+  "country": "DE",
+  "flag": "🇩🇪",
+  "blurb": "Freier Fall, Tröglhang, Hölle: prepare the Kandahar, Bavaria’s icy race slope above the Hausberg.",
+  "difficulty": 4,
+  "pisteCount": 44,
+  "pisteKm": 42.5,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-02-20",
+   "races": [
+    {
+     "date": "2027-02-20",
+     "gender": "M",
+     "discipline": "DH"
+    },
+    {
+     "date": "2027-02-21",
+     "gender": "M",
+     "discipline": "SG"
+    },
+    {
+     "date": "2027-02-27",
+     "gender": "W",
+     "discipline": "DH"
+    },
+    {
+     "date": "2027-02-28",
+     "gender": "W",
+     "discipline": "DH"
+    }
+   ],
+   "course": "Kandahar",
+   "sections": [
+    "Tröglhang",
+    "Hölle",
+    "Eishang",
+    "Seilbahnsprung",
+    "Freier Fall"
+   ],
+   "hook": "Freier Fall: 92% of ice",
+   "fact": "Freier Fall on the Kandahar is a 92% incline, the steepest section of the whole World Cup circuit.",
+   "source": "https://zugspitze.de/en/Our-mountain-worlds/Highlights/Kandahar-downhill-run"
+  },
+  "opens": "2027-02-18",
+  "goalCount": 10,
+  "goalHa": 13.49
+ },
+ {
+  "id": "lenzerheide",
+  "name": "Lenzerheide",
+  "area": "Arosa Lenzerheide – Silvano Beltrametti",
+  "country": "CH",
+  "flag": "🇨🇭",
+  "blurb": "Heimberg-Kante, Steilhang, Älpli-S: prepare the Silvano Beltrametti, the steep Swiss piste above Parpan.",
+  "difficulty": 2,
+  "pisteCount": 88,
+  "pisteKm": 65.1,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-02-20",
+   "races": [
+    {
+     "date": "2027-02-20",
+     "gender": "W",
+     "discipline": "SG",
+     "note": "listed by Wikipedia; one source says these moved to Garmisch"
+    },
+    {
+     "date": "2027-02-21",
+     "gender": "W",
+     "discipline": "SG",
+     "note": "listed by Wikipedia; one source says these moved to Garmisch"
+    }
+   ],
+   "course": "Silvano Beltrametti",
+   "sections": [
+    "Heimberg-Kante",
+    "Steilhang",
+    "Älpli-S",
+    "Wannerkurve"
+   ],
+   "hook": "Mottahütte to Parpan, flat out",
+   "fact": "The Silvano Beltrametti run starts at the Mottahütte (2,257 m) and finishes at Parpan; its steepest pitch tops 65%.",
+   "source": "https://www.weltcup-lenzerheide.ch/en/Race-track"
+  },
+  "opens": "2027-02-18",
+  "goalCount": 10,
+  "goalHa": 7.79
+ },
+ {
+  "id": "saalbach",
+  "name": "Saalbach",
+  "area": "Zwölferkogel – Skicircus",
+  "country": "AT",
+  "flag": "🇦🇹",
+  "blurb": "Schneekristall, Osthang, Zwölferkogel: prepare the 72 percent World Championship downhill above Hinterglemm.",
+  "difficulty": 2,
+  "pisteCount": 105,
+  "pisteKm": 78.3,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-02-27",
+   "races": [
+    {
+     "date": "2027-02-27",
+     "gender": "M",
+     "discipline": "DH"
+    },
+    {
+     "date": "2027-02-28",
+     "gender": "M",
+     "discipline": "SG"
+    }
+   ],
+   "course": "Schneekristall",
+   "sections": [
+    "Schneekristallsprung",
+    "Osthang"
+   ],
+   "hook": "The 2025 Worlds downhill, 72% steep",
+   "fact": "The Zwölferkogel course hosted the 2025 Worlds; its steepest pitch hits 72 percent and the Schneekristall jump flies up to 55 m.",
+   "source": "https://www.skysportaustria.at/saalbach-wm-das-sind-die-strecken/"
+  },
+  "opens": "2027-02-25",
+  "goalCount": 10,
+  "goalHa": 8.19
+ },
+ {
+  "id": "kvitfjell",
+  "name": "Kvitfjell",
+  "area": "Olympiabakken",
+  "country": "NO",
+  "flag": "🇳🇴",
+  "blurb": "Jansrudhoppet, S-Svingen, Bøygen: groom the 1994 Olympic downhill through the Norwegian forest, Russi’s fast flowing classic.",
+  "difficulty": 3,
+  "pisteCount": 54,
+  "pisteKm": 37.3,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-03-06",
+   "races": [
+    {
+     "date": "2027-03-06",
+     "gender": "M",
+     "discipline": "DH"
+    },
+    {
+     "date": "2027-03-07",
+     "gender": "M",
+     "discipline": "SG"
+    },
+    {
+     "date": "2027-03-12",
+     "gender": "W",
+     "discipline": "DH",
+     "note": "one source lists Narvik"
+    },
+    {
+     "date": "2027-03-13",
+     "gender": "W",
+     "discipline": "SG",
+     "note": "one source lists Narvik"
+    }
+   ],
+   "course": "Olympiabakken",
+   "sections": [
+    "Winterhogget",
+    "Russispranget",
+    "Jansrudhoppet",
+    "S-Svingen",
+    "Bøygen",
+    "Tunnelhoppet"
+   ],
+   "hook": "Russi’s 1994 Olympic downhill",
+   "fact": "Olympiabakken was designed by Bernhard Russi, the 1972 Olympic downhill champion, and built in 1990.",
+   "source": "https://en.wikipedia.org/wiki/Olympiabakken"
+  },
+  "opens": "2027-03-04",
+  "goalCount": 10,
+  "goalHa": 11.75
+ },
+ {
+  "id": "soldeu",
+  "name": "Soldeu",
+  "area": "Grandvalira",
+  "country": "AD",
+  "flag": "🇦🇩",
+  "blurb": "Avet, the Andorran Pyrenees’ World Cup wall: prepare the steep women’s GS and slalom above Soldeu.",
+  "difficulty": 3,
+  "pisteCount": 118,
+  "pisteKm": 106.6,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-03-06",
+   "races": [
+    {
+     "date": "2027-03-06",
+     "gender": "W",
+     "discipline": "GS"
+    },
+    {
+     "date": "2027-03-07",
+     "gender": "W",
+     "discipline": "SL"
+    }
+   ],
+   "course": "Avet",
+   "sections": [
+    "Avet GS start (2,265 m)",
+    "Skiable footbridge finish"
+   ],
+   "hook": "Andorra’s World Cup wall",
+   "fact": "Andorra’s first World Cup winners, Marlies Schild (SL) and Tessa Worley (GS), won on the Avet in 2012.",
+   "source": "https://www.alpineskiworldcup.com/post/avet-soldeu-el-tarter-2023-finals-racecourse"
+  },
+  "opens": "2027-03-04",
+  "goalCount": 10,
+  "goalHa": 11.22
+ },
+ {
+  "id": "are",
+  "name": "Åre",
+  "area": "Åre Björnen – Åre By",
+  "country": "SE",
+  "flag": "🇸🇪",
+  "blurb": "Slalombacken, Världscupbacken, Störtloppet: groom the Swedish World Cup slopes below Åreskutan before the men arrive.",
+  "difficulty": 2,
+  "pisteCount": 87,
+  "pisteKm": 77.2,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-03-13",
+   "races": [
+    {
+     "date": "2027-03-13",
+     "gender": "M",
+     "discipline": "GS"
+    },
+    {
+     "date": "2027-03-14",
+     "gender": "M",
+     "discipline": "SL"
+    }
+   ],
+   "course": "Störtloppsbacken",
+   "sections": [],
+   "hook": "Sweden’s steep World Cup wall",
+   "fact": "Åre has hosted the World Championships three times: 1954, 2007 and 2019.",
+   "source": "https://en.wikipedia.org/wiki/%C3%85re"
+  },
+  "opens": "2027-03-11",
+  "goalCount": 10,
+  "goalHa": 9.77
+ },
+ {
+  "id": "sunvalley",
+  "name": "Sun Valley",
+  "area": "Bald Mountain",
+  "country": "US",
+  "flag": "🇺🇸",
+  "blurb": "Challenger, Greyhawk, Warm Springs: prepare Baldy’s Finals course for the Sawtooth and Frontier jumps.",
+  "difficulty": 1,
+  "pisteCount": 118,
+  "pisteKm": 77.4,
+  "worldCup": {
+   "season": "2026/27",
+   "first": "2027-03-20",
+   "finals": true,
+   "races": [
+    {
+     "date": "2027-03-20",
+     "gender": "M",
+     "discipline": "DH"
+    },
+    {
+     "date": "2027-03-20",
+     "gender": "W",
+     "discipline": "DH"
+    },
+    {
+     "date": "2027-03-21",
+     "gender": "M",
+     "discipline": "SG"
+    },
+    {
+     "date": "2027-03-21",
+     "gender": "W",
+     "discipline": "SG"
+    },
+    {
+     "date": "2027-03-23",
+     "gender": "W",
+     "discipline": "GS"
+    },
+    {
+     "date": "2027-03-24",
+     "gender": "M",
+     "discipline": "GS"
+    },
+    {
+     "date": "2027-03-25",
+     "gender": "W",
+     "discipline": "SL"
+    },
+    {
+     "date": "2027-03-25",
+     "gender": "M",
+     "discipline": "SL"
+    }
+   ],
+   "course": "Greyhawk",
+   "sections": [
+    "Sawtooth Jump",
+    "Frontier Jump",
+    "Rudi's Roll",
+    "Cowboy's Corner"
+   ],
+   "hook": "Finals on Baldy, finally",
+   "fact": "The 2025 Finals downhill was cancelled by weather, so 2027 brings the first real downhill on the Warm Springs course.",
+   "source": "https://spokesman.com/stories/2025/mar/21/how-sun-valley-built-the-racecourse-for-the-fis-sk"
+  },
+  "opens": "2027-03-18",
+  "goalCount": 10,
+  "goalHa": 6.74
+ }
+]
